@@ -1,0 +1,50 @@
+﻿country=Canada; year=2021; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=642315000.0; estimation_type_desc=Actual
+country=Canada; year=2021; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=1.2435; estimation_type_desc=Actual
+country=Australia; year=2019; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=518920000.0; estimation_type_desc=Actual
+country=Australia; year=2019; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.8734; estimation_type_desc=Actual
+country=Germany; year=2018; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1384520000.0; estimation_type_desc=Actual
+country=Germany; year=2018; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=1.1128; estimation_type_desc=Actual
+country=France; year=2020; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=734210000.0; estimation_type_desc=Estimate
+country=France; year=2020; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.9542; estimation_type_desc=Estimate
+country=Japan; year=2017; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=925640000.0; estimation_type_desc=Actual
+country=Japan; year=2017; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=1.0376; estimation_type_desc=Actual
+country=India; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=684530000.0; estimation_type_desc=Actual
+country=India; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.7461; estimation_type_desc=Actual
+country=Italy; year=2016; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=592180000.0; estimation_type_desc=Actual
+country=Italy; year=2016; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=1.0845; estimation_type_desc=Actual
+country=Spain; year=2021; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=477930000.0; estimation_type_desc=Estimate
+country=Spain; year=2021; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.9184; estimation_type_desc=Estimate
+country=Netherlands; year=2019; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1286310000.0; estimation_type_desc=Actual
+country=Netherlands; year=2019; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=1.0291; estimation_type_desc=Actual
+country=Mexico; year=2020; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=356720000.0; estimation_type_desc=Actual
+country=Mexico; year=2020; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.6842; estimation_type_desc=Actual
+country=Indonesia; year=2018; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=418650000.0; estimation_type_desc=Actual
+country=Indonesia; year=2018; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=1.1562; estimation_type_desc=Actual
+country=South Africa; year=2021; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=274180000.0; estimation_type_desc=Estimate
+country=South Africa; year=2021; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.8093; estimation_type_desc=Estimate
+country=Turkey; year=2017; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=311540000.0; estimation_type_desc=Actual
+country=Turkey; year=2017; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=1.2674; estimation_type_desc=Actual
+country=Thailand; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=289730000.0; estimation_type_desc=Actual
+country=Thailand; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.7715; estimation_type_desc=Actual
+country=Malaysia; year=2020; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=332480000.0; estimation_type_desc=Actual
+country=Malaysia; year=2020; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=1.0438; estimation_type_desc=Actual
+country=Korea, Rep. of; year=2021; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=845920000.0; estimation_type_desc=Actual
+country=Korea, Rep. of; year=2021; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=1.0187; estimation_type_desc=Actual
+country=United Kingdom; year=2019; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=912430000.0; estimation_type_desc=Estimate
+country=United Kingdom; year=2019; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.9635; estimation_type_desc=Estimate
+country=Brazil; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=526840000.0; estimation_type_desc=Actual
+country=Brazil; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=1.2054; estimation_type_desc=Actual
+country=Argentina; year=2021; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=241380000.0; estimation_type_desc=Estimate
+country=Argentina; year=2021; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.6921; estimation_type_desc=Estimate
+country=Canada; year=2023; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.3112; estimation_type_desc=Actual
+country=Canada; year=2023; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.3187; estimation_type_desc=Actual
+country=Germany; year=2022; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.2764; estimation_type_desc=Actual
+country=Germany; year=2022; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.2819; estimation_type_desc=Actual
+country=Japan; year=2021; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.2441; estimation_type_desc=Actual
+country=Japan; year=2021; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.2516; estimation_type_desc=Actual
+country=India; year=2023; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.1875; estimation_type_desc=Actual
+country=India; year=2023; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.1798; estimation_type_desc=Actual
+country=Australia; year=2022; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.2224; estimation_type_desc=Estimate
+country=Australia; year=2022; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.2167; estimation_type_desc=Estimate
+country=France; year=2023; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.2389; estimation_type_desc=Actual
+country=France; year=2023; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.2413; estimation_type_desc=Actual

@@ -1,0 +1,790 @@
+﻿country=China; year=2024; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.139596; estimation_type_desc=Actual
+country=Lithuania; year=2016; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=25009.444740; estimation_type_desc=Actual
+country=France; year=2022; period_type=A; period_number=0; trade_flow=CA; trade_flow_desc=Insurance-Freight Cost; value_type_desc=Value; value=18320.77; estimation_type_desc=Estimate
+country=India; year=2021; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.2234; estimation_type_desc=Actual
+country=Canada; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.9812; estimation_type_desc=Actual
+country=Australia; year=2019; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.1045; estimation_type_desc=Estimate
+country=Mexico; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.5120; estimation_type_desc=Actual
+country=Brazil; year=2023; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.8451; estimation_type_desc=Actual
+country=Portugal; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.5555; estimation_type_desc=Actual
+country=Italy; year=2022; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0725; estimation_type_desc=Estimate
+country=Turkey; year=2024; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.6500; estimation_type_desc=Actual
+country=Austria; year=2020; period_type=A; period_number=0; trade_flow=CA; trade_flow_desc=Insurance-Freight Cost; value_type_desc=Value; value=15220.66; estimation_type_desc=Actual
+country=United States; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1987450.55; estimation_type_desc=Actual
+country=South Korea; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.3342; estimation_type_desc=Actual
+country=Egypt; year=2022; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0950; estimation_type_desc=Estimate
+country=Japan; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=812300.25; estimation_type_desc=Actual
+country=Germany; year=2021; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1432200.88; estimation_type_desc=Actual
+country=South Africa; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=98765.43; estimation_type_desc=Estimate
+country=Norway; year=2023; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=25432.11; estimation_type_desc=Actual
+country=Sweden; year=2021; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=532211.09; estimation_type_desc=Actual
+country=Belgium; year=2020; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=612908.44; estimation_type_desc=Actual
+country=Malaysia; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=275990.10; estimation_type_desc=Actual
+country=Thailand; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=301120.87; estimation_type_desc=Actual
+country=Vietnam; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=410550.22; estimation_type_desc=Actual
+country=Switzerland; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=452660.73; estimation_type_desc=Actual
+country=Chile; year=2021; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.3011; estimation_type_desc=Actual
+country=Peru; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.7444; estimation_type_desc=Actual
+country=Colombia; year=2019; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0610; estimation_type_desc=Estimate
+country=Denmark; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.0220; estimation_type_desc=Actual
+country=Finland; year=2023; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.4102; estimation_type_desc=Actual
+country=Hungary; year=2020; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.1470; estimation_type_desc=Estimate
+country=Greece; year=2023; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0844; estimation_type_desc=Estimate
+country=Ireland; year=2022; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.2030; estimation_type_desc=Actual
+country=Czech Republic; year=2021; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.2870; estimation_type_desc=Actual
+country=Austria; year=2020; period_type=A; period_number=0; trade_flow=CA; trade_flow_desc=Insurance-Freight Cost; value_type_desc=Value; value=15220.66; estimation_type_desc=Actual
+country=Pakistan; year=2020; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=64220.88; estimation_type_desc=Estimate
+country=Bangladesh; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=54210.33; estimation_type_desc=Actual
+country=Saudi Arabia; year=2021; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=220430.55; estimation_type_desc=Actual
+country=United Arab Emirates; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=330120.44; estimation_type_desc=Actual
+country=Poland; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=356880.13; estimation_type_desc=Actual
+country=Philippines; year=2021; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=118778.45; estimation_type_desc=Estimate
+country=Indonesia; year=2018; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=180540.31; estimation_type_desc=Estimate
+country=Austria; year=2021; period_type=A; period_number=0; trade_flow=CA; trade_flow_desc=Insurance-Freight Cost; value_type_desc=Value; value=16440.55; estimation_type_desc=Actual
+country=France; year=2021; period_type=A; period_number=0; trade_flow=CA; trade_flow_desc=Insurance-Freight Cost; value_type_desc=Value; value=17650.20; estimation_type_desc=Actual
+country=Germany; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1504400.11; estimation_type_desc=Actual
+country=Kenya; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.1888; estimation_type_desc=Actual
+country=Nigeria; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.6555; estimation_type_desc=Actual
+country=Morocco; year=2021; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.1442; estimation_type_desc=Estimate
+country=Algeria; year=2020; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.5881; estimation_type_desc=Actual
+country=Tunisia; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.2114; estimation_type_desc=Actual
+country=Ukraine; year=2021; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.7340; estimation_type_desc=Actual
+country=Serbia; year=2023; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.2766; estimation_type_desc=Estimate
+country=Bulgaria; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.8012; estimation_type_desc=Actual
+country=China; year=2023; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.1211; estimation_type_desc=Actual
+country=China; year=2023; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.1288; estimation_type_desc=Actual
+country=India; year=2024; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.2144; estimation_type_desc=Actual
+country=India; year=2024; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.7022; estimation_type_desc=Actual
+country=Brazil; year=2024; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.4330; estimation_type_desc=Actual
+country=Brazil; year=2024; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.8610; estimation_type_desc=Estimate
+country=South Korea; year=2023; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.3199; estimation_type_desc=Actual
+country=Japan; year=2023; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.9440; estimation_type_desc=Actual
+country=Turkey; year=2023; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.5770; estimation_type_desc=Estimate
+country=Romania; year=2023; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.6114; estimation_type_desc=Actual
+country=Portugal; year=2023; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.5666; estimation_type_desc=Actual
+country=Egypt; year=2023; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0912; estimation_type_desc=Estimate
+country=Burkina Faso; year=1953; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8.000888; estimation_type_desc=Actual
+country=France; year=1975; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=53974.35119664; estimation_type_desc=Actual
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=Comoros; year=1978; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=9.31805921; estimation_type_desc=Actual
+country=Iceland; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=6948.550343; estimation_type_desc=Actual
+country=Cayman Islands; year=1982; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1.1999998; estimation_type_desc=Actual
+country=Spain; year=1952; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=571.780657; estimation_type_desc=Actual
+country=Colombia; year=1963; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=446.0; estimation_type_desc=Actual
+country=Russian Federation; year=2009; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=284919.35143; estimation_type_desc=Actual
+country=Thailand; year=1975; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=3279.5975128; estimation_type_desc=Actual
+country=Lesotho; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.44408; estimation_type_desc=Actual
+country=Belgium; year=2020; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.14219611; estimation_type_desc=Actual
+country=Cayman Islands; year=1983; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.1999998; estimation_type_desc=Actual
+country=Belgium; year=2025; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=1.12998314; estimation_type_desc=Actual
+country=Oman; year=2000; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=2.60078; estimation_type_desc=Actual
+country=Cent. Afr. Rep.; year=2021; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00180333; estimation_type_desc=Actual
+country=Myanmar; year=1992; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.16389; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.12814215; estimation_type_desc=Actual
+country=Greece; year=2011; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=1.391955; estimation_type_desc=Actual
+country=Namibia; year=1963; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=1.39804; estimation_type_desc=Actual
+country=Bolivia (Plurinational State of); year=1983; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=3472.22; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2015; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.12901; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Saint Lucia; year=1989; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.37037; estimation_type_desc=Actual
+country=Norway; year=2010; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.168654; estimation_type_desc=Actual
+country=Montserrat; year=1998; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.37037; estimation_type_desc=Actual
+country=Romania; year=2019; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.23230602; estimation_type_desc=Actual
+country=Nepal; year=1967; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.131303; estimation_type_desc=Actual
+country=Gambia; year=2005; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0339173; estimation_type_desc=Actual
+country=Bermuda; year=1978; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.0; estimation_type_desc=Actual
+country=French Polynesia; year=2002; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.007344; estimation_type_desc=Actual
+country=France; year=2003; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.13602; estimation_type_desc=Actual
+country=Faeroe Islands; year=2004; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.164337; estimation_type_desc=Actual
+country=Comoros; year=1990; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00354317; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=2.50617; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12447875; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.37037; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.08126863; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03114165; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1609014000000000.0; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1957; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1314730322430000.0; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Comoros; year=2004; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00394112; estimation_type_desc=Calculate
+country=Guadeloupe; year=2013; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.01020408; estimation_type_desc=Calculate
+country=Martinique; year=2015; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00980392; estimation_type_desc=Calculate
+country=Réunion; year=2018; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00671141; estimation_type_desc=Calculate
+country=Mayotte; year=2020; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00555556; estimation_type_desc=Calculate
+country=French Guiana; year=2011; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00826446; estimation_type_desc=Calculate
+country=Wallis and Futuna Isds; year=2009; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00260417; estimation_type_desc=Calculate
+country=New Caledonia; year=2012; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00724638; estimation_type_desc=Calculate
+country=Belarus; year=2004; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00045122; estimation_type_desc=Calculate
+country=Belarus; year=2004; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00045831; estimation_type_desc=Calculate
+country=Romania; year=2019; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.22999411; estimation_type_desc=Calculate
+country=Romania; year=2019; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.23111547; estimation_type_desc=Calculate
+country=France; year=2003; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.13231; estimation_type_desc=Calculate
+country=France; year=2003; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=1.13894; estimation_type_desc=Calculate
+country=China, Hong Kong SAR; year=2015; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.12877; estimation_type_desc=Calculate
+country=China, Hong Kong SAR; year=2015; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12955; estimation_type_desc=Calculate
+country=Lebanon; year=2024; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Calculate
+country=Lebanon; year=2024; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Comoros; year=2004; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00394112; estimation_type_desc=Calculate
+country=Guadeloupe; year=2013; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.01020408; estimation_type_desc=Calculate
+country=Martinique; year=2015; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00980392; estimation_type_desc=Calculate
+country=Réunion; year=2018; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00671141; estimation_type_desc=Calculate
+country=Mayotte; year=2020; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00555556; estimation_type_desc=Calculate
+country=French Guiana; year=2011; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00826446; estimation_type_desc=Calculate
+country=Wallis and Futuna Isds; year=2009; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00260417; estimation_type_desc=Calculate
+country=New Caledonia; year=2012; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00724638; estimation_type_desc=Calculate
+country=Belarus; year=2004; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00045122; estimation_type_desc=Calculate
+country=Belarus; year=2004; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00045831; estimation_type_desc=Calculate
+country=Romania; year=2019; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.22999411; estimation_type_desc=Calculate
+country=Romania; year=2019; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.23111547; estimation_type_desc=Calculate
+country=France; year=2003; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.13231; estimation_type_desc=Calculate
+country=France; year=2003; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=1.13894; estimation_type_desc=Calculate
+country=China, Hong Kong SAR; year=2015; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.12877; estimation_type_desc=Calculate
+country=China, Hong Kong SAR; year=2015; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12955; estimation_type_desc=Calculate
+country=Lebanon; year=2024; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Calculate
+country=Lebanon; year=2024; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Calculate
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00004468; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00185128; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=80000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=87463200000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192270; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192270; estimation_type_desc=Actual
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00685928; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=89342000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.12447875; estimation_type_desc=Estimate
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1350045000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=2.50617; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1245000.0; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.37037; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=58432000.0; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03114165; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=781250000.0; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.08126863; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00000091; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00481273; estimation_type_desc=Estimate
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1609014000000000.0; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=174.2235; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00000000; estimation_type_desc=Actual
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=351920.0; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1284400.0; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=845000000.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=920000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00004468; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00185128; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=80000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=87463200000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192270; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192270; estimation_type_desc=Actual
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00685928; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=3721456000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.11844121; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1350045000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1287743000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=2.50617; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=2.40133; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=89342000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=91234000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.12447875; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12199342; estimation_type_desc=Estimate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1350045000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=2.40133; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=89342000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12199342; estimation_type_desc=Estimate
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1245000.0; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.37037; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1609014000000000.0; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=174.2235; estimation_type_desc=Actual
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00000091; estimation_type_desc=Estimate
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03114165; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=58432000.0; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.08126863; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=781250000.0; estimation_type_desc=Actual
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00481273; estimation_type_desc=Estimate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1284400.0; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=351920.0; estimation_type_desc=Calculate
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=920000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=845000000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=89342000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.12447875; estimation_type_desc=Estimate
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1350045000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=2.50617; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1245000.0; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.37037; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=58432000.0; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03114165; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=781250000.0; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.08126863; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00000091; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00481273; estimation_type_desc=Estimate
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1609014000000000.0; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=174.2235; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00000000; estimation_type_desc=Actual
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=351920.0; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1284400.0; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=845000000.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=920000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00004468; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00185128; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=80000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=87463200000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192270; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192270; estimation_type_desc=Actual
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00685928; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=3721456000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.11844121; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1350045000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1287743000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=2.50617; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=2.40133; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=89342000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=91234000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.12447875; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12199342; estimation_type_desc=Estimate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1350045000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=2.40133; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=89342000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12199342; estimation_type_desc=Estimate
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1245000.0; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.37037; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1609014000000000.0; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=174.2235; estimation_type_desc=Actual
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00000091; estimation_type_desc=Estimate
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03114165; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=58432000.0; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.08126863; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=781250000.0; estimation_type_desc=Actual
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00481273; estimation_type_desc=Estimate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1284400.0; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=351920.0; estimation_type_desc=Calculate
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=920000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=845000000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=89342000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.12447875; estimation_type_desc=Estimate
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1350045000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=2.50617; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1245000.0; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.37037; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=58432000.0; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03114165; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=781250000.0; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.08126863; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00000091; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00481273; estimation_type_desc=Estimate
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1609014000000000.0; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=174.2235; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00000000; estimation_type_desc=Actual
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=351920.0; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1284400.0; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=845000000.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=920000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00004468; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00185128; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=80000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=87463200000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192270; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192270; estimation_type_desc=Actual
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00685928; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=3721456000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.11844121; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1350045000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1287743000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=2.50617; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=2.40133; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=89342000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=91234000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.12447875; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12199342; estimation_type_desc=Estimate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1350045000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=2.40133; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=89342000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12199342; estimation_type_desc=Estimate
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1245000.0; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.37037; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1609014000000000.0; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=174.2235; estimation_type_desc=Actual
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00000091; estimation_type_desc=Estimate
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03114165; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=58432000.0; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.08126863; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=781250000.0; estimation_type_desc=Actual
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00481273; estimation_type_desc=Estimate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1284400.0; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=351920.0; estimation_type_desc=Calculate
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=920000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=845000000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=89342000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.12447875; estimation_type_desc=Estimate
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1350045000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=2.50617; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1245000.0; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.37037; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=58432000.0; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03114165; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=781250000.0; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.08126863; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00000091; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00481273; estimation_type_desc=Estimate
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1609014000000000.0; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=174.2235; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00000000; estimation_type_desc=Actual
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=351920.0; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1284400.0; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=845000000.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=920000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00004468; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00185128; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=80000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=87463200000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192270; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192270; estimation_type_desc=Actual
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00685928; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=3721456000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.11844121; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1350045000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1287743000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=2.50617; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=2.40133; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=89342000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=91234000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.12447875; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12199342; estimation_type_desc=Estimate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1350045000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=2.40133; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=89342000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12199342; estimation_type_desc=Estimate
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1245000.0; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.37037; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1609014000000000.0; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=174.2235; estimation_type_desc=Actual
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00000091; estimation_type_desc=Estimate
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03114165; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=58432000.0; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.08126863; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=781250000.0; estimation_type_desc=Actual
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00481273; estimation_type_desc=Estimate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1284400.0; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=351920.0; estimation_type_desc=Calculate
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=920000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=845000000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=89342000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.12447875; estimation_type_desc=Estimate
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1350045000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=2.50617; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1245000.0; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.37037; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=58432000.0; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03114165; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=781250000.0; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.08126863; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00000091; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00481273; estimation_type_desc=Estimate
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1609014000000000.0; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=174.2235; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00000000; estimation_type_desc=Actual
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=351920.0; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1284400.0; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=845000000.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=920000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00004468; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00185128; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=80000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=87463200000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192270; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=4; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03192270; estimation_type_desc=Actual
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00685928; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=2; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=3721456000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.11844121; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12769082; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=20000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1350045000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1287743000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=2.50617; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=2.40133; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=89342000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=91234000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.12447875; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12199342; estimation_type_desc=Estimate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1350045000.0; estimation_type_desc=Actual
+country=Venezuela (Bolivarian Rep. of); year=1996; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=2.40133; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=4589234000.0; estimation_type_desc=Actual
+country=China, Hong Kong SAR; year=2022; period_type=Q; period_number=2; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.03192271; estimation_type_desc=Actual
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=89342000.0; estimation_type_desc=Estimate
+country=China, Macao SAR; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.12199342; estimation_type_desc=Estimate
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1245000.0; estimation_type_desc=Actual
+country=Saint Kitts-Nevis; year=2014; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.37037; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=1609014000000000.0; estimation_type_desc=Actual
+country=Dem. Rep. of the Congo; year=1956; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=174.2235; estimation_type_desc=Actual
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.00000335; estimation_type_desc=Estimate
+country=Br. Virgin Is; year=2022; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00000091; estimation_type_desc=Estimate
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.0; estimation_type_desc=Actual
+country=Neth. Antilles; year=1955; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.03114165; estimation_type_desc=Actual
+country=Other Asia, nes; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=58432000.0; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=1.08126863; estimation_type_desc=Actual
+country=Extra-EU28; year=2023; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=781250000.0; estimation_type_desc=Actual
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=8836.49934397; estimation_type_desc=Estimate
+country=South-Eastern Europe; year=1968; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00481273; estimation_type_desc=Estimate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.89352318; estimation_type_desc=Calculate
+country=Saint Pierre-Miquelon; year=2001; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=1284400.0; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00171482; estimation_type_desc=Calculate
+country=Guinea-Bissau; year=1997; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=351920.0; estimation_type_desc=Calculate
+country=Lebanon; year=2024; period_type=Q; period_number=1; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Conversion Factor; value=0.00001117; estimation_type_desc=Actual
+country=Belarus; year=2004; period_type=Q; period_number=3; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=0.00046282; estimation_type_desc=Actual
+country=Argentina; year=1973; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=920000000000.0; estimation_type_desc=Actual
+country=Brazil; year=1957; period_type=Q; period_number=4; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Conversion Factor; value=21865800000000.0; estimation_type_desc=Actual
+country=Uganda; year=1948; period_type=A; period_number=0; trade_flow=X; trade_flow_desc=Exports; value_type_desc=Value; value=0.0; estimation_type_desc=Actual
+country=Lebanon; year=2024; period_type=A; period_number=0; trade_flow=M; trade_flow_desc=Imports; value_type_desc=Value; value=845000000.0; estimation_type_desc=Actual

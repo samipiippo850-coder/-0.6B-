@@ -1,0 +1,18 @@
+{
+  "trade_fixed_label_classification": {
+    "file_name": "trade_fixed_label_classification.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "trade_rule_extraction": {
+    "file_name": "trade_rule_extraction.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  }
+}

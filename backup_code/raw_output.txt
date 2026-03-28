@@ -1,0 +1,15 @@
+﻿{
+  "country": "China",
+  "year": 2024,
+  "period_type": "Q",
+  "period_number": 3,
+  "trade_flow": {
+    "desc": "Imports"
+  },
+  "value_type_desc": "Conversion Factor",
+  "value": {
+    "type": "Value",
+    "code": "0.139596",
+    "estimation_type": "Actual"
+  }
+}

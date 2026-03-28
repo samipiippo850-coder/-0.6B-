@@ -1,0 +1,46 @@
+﻿### model
+model_name_or_path: C:/Users/13155/Desktop/LlamaFactory-main/LlamaFactory-main/models/Qwen/Qwen2___5-0___5B-Instruct
+trust_remote_code: true
+
+### method
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_target: all
+lora_rank: 8
+lora_alpha: 16
+lora_dropout: 0.05
+
+### dataset
+dataset_dir: data
+dataset: trade_rule_extraction
+template: qwen
+cutoff_len: 512
+max_samples: 500
+overwrite_cache: true
+preprocessing_num_workers: 1
+
+### output
+output_dir: saves/qwen_trade_extract_lora
+logging_steps: 10
+save_steps: 50
+plot_loss: true
+overwrite_output_dir: true
+report_to: none
+
+### train
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 4
+learning_rate: 1.0e-4
+num_train_epochs: 1.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.05
+max_grad_norm: 1.0
+bf16: false
+fp16: false
+
+### eval
+val_size: 0.1
+per_device_eval_batch_size: 1
+eval_strategy: steps
+eval_steps: 50
